@@ -1,4 +1,3 @@
-# Beta Version
 ## FAQ
 Q: How do I create a custom Assembly definition file?
 A: Go to your Windows temp folder and then open the WASP-Assembler folder **C:\Users\<your user>\AppData\Local\Temp\WASP-Assembler**.
