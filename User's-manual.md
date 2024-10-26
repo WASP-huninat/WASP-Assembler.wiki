@@ -5,7 +5,7 @@ Go to your temp Folder and search for WASP-Assempler or use the provided Path
 
 now create a new Text Document and change the file extension to .json
 
-# How to write the File
+# How to write the custom Assembly definition file
 Write it as specifid below
 
 ## begin of the File
@@ -79,7 +79,16 @@ Write it as specifid below
 1. }
 
 
+# Write the Assembly code in the WASP-Assembler window
+when you write inside the **Assembly code Text Box** you have multiple Possibility's to write the Value
 
+## Possible Values
+
+* Integer number = # number
+> example: #1
+* Binary number = binary number
+> example: 0001
+> Hex will come in the future
 
 
 
