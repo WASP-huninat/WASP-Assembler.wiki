@@ -1,7 +1,7 @@
 ## FAQ
 Q: How do I create a custom Assembly definition file?
 A: Go to your Windows temp folder and then open the WASP-Assembler folder **C:\Users\<your user>\AppData\Local\Temp\WASP-Assembler**.
-   I would recomment you take a look in the example file. In this Wiki you can see all the prefixes.
+   I would recomment you take a look in the example file. [You can find a list of the prefixes that can be used here.](https://github.com/WASP-huninat/WASP-Assembler/wiki/Prefixes#prefixes)
    Then create your own json file because the **Example.json** **resets at Programm start**.
 
 Q: How are values separated?
