@@ -1,39 +1,39 @@
-# How To Create a custom Assembly definition file
+# How To create a custom assembly definition file
 
-Go to your temp Folder and search for WASP-Assempler or use the provided Path
+Go to your temp folder and search for WASP-Assembler or use the provided path
 > %LOCALAPPDATA%\Temp\WASP-Assembler
 
-now create a new Text Document and change the file extension to .json
+Now create a new text document and change the file extension to .json
 
-# How to write the custom Assembly definition file
-Write it as specifid below
+# How to write the custom assembly definition file
+Write it as shown below
 
-## begin of the File
+## Beginning of the file
 * **{**
 
-## Header Information
+## Header information
 * "Instruction_Bits": "16", 
-> replace the 16 by your instruction Bit Count
+> replace the 16 with your instruction bit count
 * "Most_Significant_Bit": "left",
-> sets if the highest bit is left or right
+> set whether the most significant bit is left or right
 
-## Add Assembly Instructions
-* "Assembly_Instuctions": [
+## Add assembly instructions
+* "Assembly_Instructions": [
 1. {
 2. "Assembly_Mnemotic": "",
-> write the Instruction Mnemonic inside the ""  
-> **Keep in mind that this is not case sensitiv**
+> Write the assembly mnemonic inside the ""  
+> **Note in mind that this is not case sensitive and do not use spaces.**
 3. "Parameter_Order": [],
-> this Specifies the Order of the Parameters and their length written as "_Character Length_" without the space inbetween
+> This specifies the order of the parameters and their length, written as "_character length_" without the  whitespace in between.
 4. "Binary": ["","","","","","","","","","","","","","","",""]
-> write a **""** for every bit defined in the header as **"Instruction_Bits"** inside the [] and write a **,** inbetween
+> Write a **""** for each bit defined in the header as **"Instruction_Bits"** inside the [] and write a **,** in between.
 
-> write only one Character inside the **""** and it needs to be specified in the list below
+> Write only one character inside the **""** and it must be specified in the list below
 5. }
 
-> add a **,** to the end if you need to add more Instuctions and repeat step 1 - 5
+> Add a **,** at the end if you need to add more instructions and repeat steps 1 - 5
 
-## End Of the file
+## End of file
 * ]
 * }
 
@@ -46,15 +46,15 @@ Write it as specifid below
 * "Z"; Destination
 * "I"; Immediate
 * "A"; Address
-* "2" - "9"; User defined
+* "2" - "9"; user defined
 
-> you could also use the chars where i wrote a Description for other stuff **excluding "0" and "1" because these are fixed values**
+> You can also use the chars where I wrote a description for other stuff **except "0" and "1" because they are fixed values.**
 
 ## Example json file
 1. {
-1. "Instruction_Bits": "16",`
-1. "Most_Significant_Bit": "left",`
-1. "Assembly_Instuctions": [`
+1. "Instruction_Bits": "16",
+1. "Most_Significant_Bit": "left",
+1. "Assembly_Instructions": [
 1. {
 1. "Assembly_Mnemotic": "NOP",
 1. "Parameter_Order": [],
@@ -78,16 +78,18 @@ Write it as specifid below
 1. ]
 1. }
 
+You can also find it in your temp folder as well. **Note that this file will be overwritten every time you start the assembler**.
+> %LOCALAPPDATA%\Temp\WASP-Assembler\Example.json
 
-# Write the Assembly code in the WASP-Assembler window
-when you write inside the **Assembly code Text Box** you have multiple Possibility's to write the Value
+# Write the assembler code in the WASP-Assembler window.
+When writing in the **Assembly code text box** you have several possibilities to write the value.
 
-## Possible Values
+## Possible values
 
 * Integer number = # number
-> example: #1
-* Binary number = binary number
-> example: 0001
+> Example: #1
+* Binary number = Binary number
+> Example: 0001
 
 > Hex will come in the future
 
