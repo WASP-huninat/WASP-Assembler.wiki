@@ -88,6 +88,7 @@ when you write inside the **Assembly code Text Box** you have multiple Possibili
 > example: #1
 * Binary number = binary number
 > example: 0001
+
 > Hex will come in the future
 
 
