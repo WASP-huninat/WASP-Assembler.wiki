@@ -1,4 +1,4 @@
-## Prefixes
+## Binary
 
 Number system separation:
 * Integer number = # number
