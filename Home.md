@@ -16,7 +16,7 @@ In this section I will explain the UI.
 > Location: top, left corner
 
 If you click on it, a drop down menu will open where all the assembly definition files in your temp folder are listed.
-> C:\Users\[your-user]\AppData\Local\Temp\WASP-Assembler
+> Path: %LOCALAPPDATA%\Temp\WASP-Assembler
 
 When you click on Example.json, the text changes to **Selected Assembler: Example**.
 ## Assemble (top left)
