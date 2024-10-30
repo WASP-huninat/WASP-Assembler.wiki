@@ -10,7 +10,6 @@ It will be updated when the final version is ready.
 
 In this section I will explain the UI.
 
-![image](https://github.com/user-attachments/assets/bdae2349-9d63-420a-98fd-7f519dadf862)
 ![image](https://github.com/user-attachments/assets/2a9cb7d9-d108-4cad-b9aa-b5dceb500db2)
 
 ## Selected Assembler 
