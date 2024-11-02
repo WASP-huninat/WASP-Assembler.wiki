@@ -3,14 +3,14 @@ Welcome to the WASP-Assembler wiki!
 # This is currently a Bete version
 It will be updated when the final version is ready.
 
-* from the list of features i wanted to do is only customizable color scheme and possibility to write the values in hexadecimal not finished.
+* from the list of features i wanted to do is only customizable color scheme not finished.
 * I am aware of the bug that when you press Enter or type, the line you are editing scrolls to the top.
 
 # Overview (UI not final)
 
 In this section I will explain the UI.
 
-![image](https://github.com/user-attachments/assets/2a9cb7d9-d108-4cad-b9aa-b5dceb500db2)
+![image](https://github.com/user-attachments/assets/af708872-09a7-4fa2-93b5-c991d0fe956f)
 
 ## Selected Assembler 
 > Location: top, left corner
