@@ -91,8 +91,6 @@ When writing in the **Assembly code text box** you have several possibilities to
 * Binary number = Binary number
 > Example: 0001
 
-> Hex will come in the future
-
 
 
 
