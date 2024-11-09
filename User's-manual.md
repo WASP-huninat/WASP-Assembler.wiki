@@ -92,6 +92,7 @@ When writing in the **Assembly code text box** you have several possibilities to
 > Example: 0001
 
 # Syntax of assembly code
+It is **not** case sensitive.
 
 ## With one parameter
 Assembly_Mnemotic Parameter
