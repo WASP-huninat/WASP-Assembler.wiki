@@ -91,7 +91,10 @@ When writing in the **Assembly code text box** you have several possibilities to
 * Binary number = Binary number
 > Example: 0001
 
+# Syntax of assembly code
 
+## With one parameter
+Assembly_Mnemotic Parameter
 
-
-
+## With more parameters
+Assembly_Mnemotic Parameter(1), Parameter(2),... Parameter(n)
