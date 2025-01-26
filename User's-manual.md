@@ -17,17 +17,28 @@ Write it as shown below
 * "Most_Significant_Bit": "left",
 > set whether the most significant bit is left or right
 
+## Label Settings
+* "Label_Convert_To" : {
+* "Address_Bits": 5,
+> replace 5 by your Count Of All Address Bits
+* "Additional_Instructions": [],
+> Write something inside the **[]** only if another op is needed before the JMP\
+> as "_the name of the assembly_Mnemotic_", currently you can only do one op before the jump.\
+> example:\
+> **"Address_Bits": 10**\
+> **"Additional_Instructions": ["JMP"]** 
+* },
+
 ## Add assembly instructions
 * "Assembly_Instructions": [
 1. {
 2. "Assembly_Mnemotic": "",
-> Write the assembly mnemonic inside the ""  
+> Write the assembly mnemonic inside the ""\
 > **Note in mind that this is not case sensitive and do not use spaces.**
 3. "Parameter_Order": [],
 > This specifies the order of the parameters and their length, written as "_character length_" without the  whitespace in between.
 4. "Binary": ["","","","","","","","","","","","","","","",""]
-> Write a **""** for each bit defined in the header as **"Instruction_Bits"** inside the [] and write a **,** in between.
-
+> Write a **""** for each bit defined in the header as **"Instruction_Bits"** inside the [] and write a **,** in between.\
 > Write only one character inside the **""** and it must be specified in the list below
 5. }
 
@@ -48,12 +59,17 @@ Write it as shown below
 * "A"; Address
 * "2" - "9"; user defined
 
-> You can also use the chars where I wrote a description for other stuff **except "0" and "1" because they are fixed values.**
+> You can also use the chars where I wrote a description for other stuff **except "0" and "1" because they are fixed values.**\
+> If you need more values, you can use other letters from the ASCII character set.
 
 ## Example json file
 1. {
 1. "Instruction_Bits": "16",
 1. "Most_Significant_Bit": "left",
+1. "Label_Convert_To" : {
+1. "Address_Bits": 5,
+1. "Additional_Instructions": ["JMP"],
+},
 1. "Assembly_Instructions": [
 1. {
 1. "Assembly_Mnemotic": "NOP",
